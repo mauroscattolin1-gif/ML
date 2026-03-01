@@ -1,0 +1,33 @@
+FILTERING
+
+filter1 = (dataset["Survived"] == 1)
+filtered_dataset = dataset[filter1]
+print(f"There we go, one: \n {filtered_dataset}")
+
+filter2 = (filtered_dataset["Sex"] == "male")
+filtered_dataset_final = filtered_dataset[filter2]
+print(f"There we go, two: \n {filtered_dataset_final}")
+
+
+
+
+
+######################################################
+
+
+
+# Develop your solution here
+mat3 = np.random.randint(1,5,(5,5))
+num = mat3.shape
+
+for i in range(num[0]):
+  mat3[i,i] = 0
+for i in range(num[0]):
+  for j in range(num[1]):
+    print(mat3[i,j], end=' ')
+  print("\n")
+#final statment control
+if np.trace(mat3) == 0:
+    print("The matrix has zero trace")
+else:
+    print("The matrix has a trace different from zero")
